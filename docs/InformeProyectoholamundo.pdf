@@ -1,0 +1,149 @@
+%PDF-1.4
+%????
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [9 0 R 11 0 R 15 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 1086 >>
+stream
+BT /F2 15 Tf 0.07 0.09 0.15 rg 158.83 651.89 Td (Actividad 2: El Taller del Programador) Tj ET
+BT /F1 12 Tf 0.25 0.28 0.35 rg 235.54 623.89 Td (Proyecto HOLAMUNDO) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 201.78 579.89 Td (Santino Laudati - 5to Anio 3ra Division) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 183.13 561.89 Td (E.E.S.T. N.o 1 "Eduardo Ader" - Vicente Lopez) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 157.23 543.89 Td (Laboratorio de Programacion \(LPR\) - 5to 3ra Grupos A-B) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 109.98 525.89 Td (Docentes: Prof. Mansilla Munoz York Elias y Prof. Yamil De Jesus Ganduglia) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 251.66 507.89 Td (Ciclo Lectivo 2026) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 151.07 489.89 Td (Cuenta de GitHub: SantinoLaudati \(santilaudati@gmail.com\)) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 154.53 465.89 Td (Repositorio: ) Tj ET
+BT /F1 11 Tf 0.11 0.31 0.85 rg 216.57 465.89 Td (https://github.com/SantinoLaudati/holamundo) Tj ET
+0.11 0.31 0.85 RG 0.6 w 216.57 463.89 m 440.75 463.89 l S
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (1) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [216.57 462.89 440.75 476.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/holamundo) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 7 0 R /Annots [8 0 R] >>
+endobj
+10 0 obj
+<< /Length 4822 >>
+stream
+BT /F2 12 Tf 0.07 0.09 0.15 rg 261.8 763.89 Td (Introduccion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 743.89 Td (El presente informe documenta la configuracion del entorno de desarrollo integrado) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 727.39 Td (\(Visual Studio Code, extensiones C/C++ y compilador GCC/MinGW o entorno OnlineGDB\)) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 710.89 Td (junto con la implementacion del primer programa en C++ dentro de la estructura estandar) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 694.39 Td (del repositorio.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 267.88 667.89 Td (Desarrollo) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 641.89 Td (Estructura del proyecto y codigo fuente) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 624.89 Td (Se organizo la carpeta holamundo/ con src/main.cpp, docs/, capturas/, .gitignore,) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 608.39 Td (LICENSE y README.md. La salida de consola incluye el nombre completo del estudiante) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 591.89 Td (Santino Laudati conforme a la regla anticopia.) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 565.39 Td (Cuestionario Tecnico de Control) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 548.39 Td (1. Entorno mas intuitivo:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 231.93 548.39 Td (Visual Studio Code resulta el mas intuitivo por su interfaz) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 531.89 Td (limpia, explorador integrado, terminal embebida y ecosistema de extensiones.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 511.39 Td (2. Caracteristicas de un IDE:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 254.23 511.39 Td (El resaltado de sintaxis, el autocompletado IntelliSense,) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 494.89 Td (la deteccion temprana de errores y el depurador paso a paso.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 474.39 Td (3. Tarea mas dificil de configurar:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 281.21 474.39 Td (Configurar correctamente el compilador MinGW/GCC) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 457.89 Td (en la variable de entorno Path de Windows \(o utilizar OnlineGDB en PCs de laboratorio sin) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 441.39 Td (permisos\).) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 420.89 Td (4. Editor de Texto vs IDE:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 239 420.89 Td (Un editor de texto como Sublime Text edita codigo) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 404.39 Td (rapidamente sin compilador propio; un IDE como Visual Studio Community integra editor,) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 387.89 Td (compilador, enlazador y depurador.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 367.39 Td (5. Aplicaciones futuras \(6to y 7mo anio\):) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 317.06 367.39 Td (Aplicaciones web, de escritorio y sistemas) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 350.89 Td (embebidos vinculados a sensores para la Expotecnica.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 330.39 Td (6. Otros lenguajes de interes:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 257.47 330.39 Td (Python para automatizacion y analisis de datos, y C# o) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 313.89 Td (TypeScript para aplicaciones modernas.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 293.39 Td (7. Importancia del orden y nomenclatura:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 317.66 293.39 Td (Estandarizar carpetas \(src/, docs/, capturas/\)) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 276.89 Td (evita perdidas de archivos y facilita el control de versiones en Git.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 256.39 Td (8. Entorno ideal:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 188.4 256.39 Td (Incluiria configuracion automatica del compilador C++, visualizacion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 239.89 Td (en vivo de RAM y asistente de commits Git.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 219.39 Td (9. Uso de Inteligencia Artificial:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 269.46 219.39 Td (Sirve para aclarar errores y buenas practicas siempre) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 202.89 Td (que el estudiante analice y comprenda cada linea sin copiar sin criterio.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 182.39 Td (10. Meta principal en LPR:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 242.96 182.39 Td (Dominar la programacion estructurada y orientada a objetos) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 165.89 Td (en C++, junto con Git y documentacion tecnica profesional.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 265.4 139.39 Td (Conclusion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 119.39 Td (La actividad sento las bases tecnicas del entorno de desarrollo C++ y consolido la) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 102.89 Td (disciplina de organizar y documentar cada proyecto desde su primer archivo ejecutable.) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (2) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 10 0 R  >>
+endobj
+12 0 obj
+<< /Length 1011 >>
+stream
+BT /F2 12 Tf 0.07 0.09 0.15 rg 262.78 763.89 Td (Referencias) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 743.89 Td (American Psychological Association. \(2020\). Publication manual of the American Psychological) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 727.89 Td (Association \(7.a ed.\). ) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 196.38 727.89 Td (https://doi.org/10.1037/0000165-000) Tj ET
+0.11 0.31 0.85 RG 0.5 w 196.38 726.39 m 366.69 726.39 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 707.89 Td (Laudati, S. \(2026\). holamundo [Repositorio de codigo fuente]. GitHub.) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 94 691.89 Td (https://github.com/SantinoLaudati/holamundo) Tj ET
+0.11 0.31 0.85 RG 0.5 w 94 690.39 m 307.99 690.39 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 671.89 Td (Mansilla Munoz, Y. E. \(2026\). Actividad 2: El taller del programador [Material de clase]. E.E.S.T.) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 655.89 Td (N.o 1 Eduardo Ader.) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (3) Tj ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [196.38 725.89 366.69 738.89] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1037/0000165-000) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [94 689.89 307.99 702.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/holamundo) >> >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 12 0 R /Annots [13 0 R 14 0 R] >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000135 00000 n 
+0000000232 00000 n 
+0000000334 00000 n 
+0000000439 00000 n 
+0000000534 00000 n 
+0000001672 00000 n 
+0000001841 00000 n 
+0000002020 00000 n 
+0000006895 00000 n 
+0000007061 00000 n 
+0000008125 00000 n 
+0000008287 00000 n 
+0000008453 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+8642
+%%EOF
